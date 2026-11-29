@@ -971,6 +971,43 @@
         "USER_2026-11-22_EVENING_SHIFT_HOURS_AND_TIPS_REPORT",
         "USER_2026-11-22_EVENING_HOME_AND_NESSIE_REPORT"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "checkpoint": "NIGHT_CLOSURE",
+      "status": "USER_REPORTED_SHIFT_COMPLETED_HOME_SAFE",
+      "summary": "Bounded Nov 29 closure; shift completed, home safe. Exact time/pay/tips unverified; November reconciliation planned Nov 30. Inbox intentionally not checked; no new project focus.",
+      "work_shift": {
+        "workplace": "DREGENO / Spielzeugschachtel Seiffen",
+        "start_local": null,
+        "end_local": null,
+        "break_minutes": null,
+        "paid_hours_status": "UNVERIFIED",
+        "tips_amount": null
+      },
+      "limitations": [
+        "Exact Nov 29 shift start/end, breaks, paid hours and tips not verified in this closure.",
+        "Nov 22 conversational summary conflicts with existing DOS closure; preserve existing record and reconcile against actual shift records Nov 30.",
+        "No inbox check requested; external status not reverified.",
+        "No new formal project focus or priority override."
+      ],
+      "archival": "discipline_os/archive/daily_state_snapshot_2026-11-22_archived_2026-11-29.json",
+      "focus_change": "None",
+      "next_action": "Rest tonight. Nov 30: allow winter walking buffer for planned 07:55 bus (exact departure not yet independently verified), attend shift and reconcile November hours against arrival plan and actual records.",
+      "gate": {
+        "classification": "MAINTENANCE",
+        "semantic_intents": [
+          "REVIEW",
+          "EXECUTION"
+        ],
+        "impact": 3,
+        "decision": "ALLOW",
+        "reason": "Explicit bounded daily closure; no project expansion."
+      },
+      "authority": [
+        "USER_2026-11-29_EVENING_HOME_REPORT",
+        "USER_2026-11-29_SHIFT_REPORTS"
+      ]
     }
   ],
   "weekly_reviews": []
