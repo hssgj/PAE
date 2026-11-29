@@ -1,11 +1,11 @@
 {
   "version": "0.5",
   "state_status": "CONFIRMED",
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "current_focus": {
     "project": null,
     "milestone": "No single active execution focus is selected. Focus is optional; do not force PAE or another project into this field merely to fill it. Existing active projects remain active, but none is today's chosen project priority.",
-    "next_action": "No active project execution focus selected. Nov 22 night: rest. At the next DREGENO shift, notice the first work-restlessness trigger and, if useful, clarify one concrete kitchen responsibility (existing C-015). Verify shift transport only as needed. N26/coeo response and settlement remain unverified; address any actual formal notice.",
+    "next_action": "No active project execution focus selected. Nov 29 night: rest. Nov 30 attend scheduled DREGENO shift, verify transport as needed, reconcile November shift hours using actual records. Existing C-015 remains active; observe restlessness and clarify task ownership if useful. External financial status not reverified.",
     "status": "NO_ACTIVE_FOCUS_SELECTED",
     "authority": "USER_EXPLICIT_ORIENTATION_2026-10-19"
   },
@@ -89,45 +89,37 @@
     "Sokol recipes/menu materials and Frostfire Chronicle (#55/#34) are preserved as professional/creative archive, removed from active work."
   ],
   "blocked_items": [],
-  "last_review": "2026-11-22",
-  "review_note": "Nov 22 bounded night closure based on user reports: DREGENO shift 10:20–16:45 (6 h 25 m elapsed; breaks/paid hours unverified), tips left in workplace pouch (amount unverified), approved early departure, safe home return with bicycle, Nessie walked. Year-end restlessness milestone C-015 already exists; no new commitment or project focus. Earlier daily view archived; unrelated external-item statuses not globally reverified.",
+  "last_review": "2026-11-29",
+  "review_note": "Bounded Nov 29 closure; shift completed, home safe. Exact time/pay/tips unverified; November reconciliation planned Nov 30. Inbox intentionally not checked; no new project focus.",
   "temporary_priority_override": null,
   "temporary_scope_authorizations": [],
   "last_day_closure": {
-    "date": "2026-11-22",
-    "status": "USER_REPORTED_SHIFT_COMPLETED_HOME_SAFE_NESSIE_WALKED_TIPS_UNCOUNTED",
+    "date": "2026-11-29",
+    "status": "USER_REPORTED_SHIFT_COMPLETED_HOME_SAFE",
     "work_shift": {
       "workplace": "DREGENO / Spielzeugschachtel Seiffen",
-      "start_local": "10:20",
-      "end_local": "16:45",
-      "elapsed_minutes": 385,
-      "elapsed_duration": "6 h 25 min",
+      "start_local": null,
+      "end_local": null,
       "break_minutes": null,
       "paid_hours_status": "UNVERIFIED",
-      "wage_for_shift_status": "NOT_CALCULATED_OR_CONFIRMED",
-      "tips_amount": null,
-      "tips_location": "LEFT_IN_POUCH_AT_WORKPLACE_USER_REPORTED",
-      "early_departure": "APPROVED_USER_REPORTED",
-      "manager_praise": "USER_REPORTED"
+      "tips_amount": null
     },
     "user_reported_outcomes": [
-      "Completed the Nov 22 DREGENO shift; preparation work included schnitzels and ducks, with idle periods reported.",
-      "Early departure approved after request regarding bicycle; user reports being praised.",
-      "Arrived home safely with bicycle; earlier report indicates approximately 18:02.",
-      "By 19:58 user reports Nessie walked, no longer outside in freezing weather, home and preparing Swiss chocolate reward.",
-      "Existing year-end work-restlessness achievement C-015 recognized; first trigger identification is the next bounded work practice."
+      "Completed first Advent Sunday shift; returned to stove/service and worked independently; user reports stressful communication and dishwashing backlog.",
+      "Father visited workplace with homemade strudel; positive experience reported.",
+      "Home safely by evening; preparing bath, not yet confirmed completed.",
+      "User plans November hours reconciliation Nov 30 using arrival plan and actual shift records; tomorrow's ride unavailable."
     ],
     "limitations": [
-      "Shift break length, payable hours, and actual wages not confirmed.",
-      "Gratuities amount unknown; pouch left at workplace; not treated as received cash.",
-      "No formal Nov 22 daily priority ranking inferred from this retrospective closure.",
-      "Other external commitments and dated statuses were not reverified in this closure."
+      "Exact Nov 29 shift start/end, breaks, paid hours and tips not verified in this closure.",
+      "Nov 22 conversational summary conflicts with existing DOS closure; preserve existing record and reconcile against actual shift records Nov 30.",
+      "No inbox check requested; external status not reverified.",
+      "No new formal project focus or priority override."
     ],
-    "next_action": "Rest tonight. At the next shift, notice the first boredom/restlessness trigger before choosing a response; clarify one responsibility if useful. Count tips and reconcile actual paid hours when available.",
+    "next_action": "Rest tonight. Nov 30: allow winter walking buffer for planned 07:55 bus (exact departure not yet independently verified), attend shift and reconcile November hours against arrival plan and actual records.",
     "authority": [
-      "USER_2026-11-22_EVENING_SHIFT_HOURS_AND_TIPS_REPORT",
-      "USER_2026-11-22_HOME_AND_NESSIE_CONFIRMATION",
-      "USER_2026-11-22_DAY_CONVERSATION"
+      "USER_2026-11-29_EVENING_HOME_REPORT",
+      "USER_2026-11-29_SHIFT_REPORTS"
     ]
   },
   "scope_reduction": {
@@ -201,7 +193,7 @@
     ],
     "notes": "For #49 only second-wave continuation retired; first-wave archive preserved. #55 keeps recipes and Frostfire Chronicle as archive. #35 preserved after self-correction. #39/#40 kept after self-correction. #28 assistant-history erasure not performed; only active-scope retirement. #22/#24 'finish tomorrow or drop' does not authorize a new overnight build, and tomorrow's clinic/export have priority. #42 not resolved explicitly enough to remove. #5 tutoring was not explicitly decided in this numbered reply; existing active status retained until selected or renegotiated."
   },
-  "daily_priorities_date": "2026-11-22",
+  "daily_priorities_date": "2026-11-29",
   "morning_orientation_2026_10_16": {
     "status": "PARTIAL_USER_REPORTED_PLAN_DAY_PRIORITIES_STALE",
     "user_reported_plan": "Preparing to leave for work; aiming to depart around 07:59. Plans to pass One1 Hora Svaté Kateřiny for tobacco/papers/cigarettes and possibly snacks. Thermal layer and leather gardening gloves packed; headphones not charged.",
@@ -212,7 +204,7 @@
     ],
     "authority": "USER_REPORT_2026-10-16"
   },
-  "daily_priorities_status": "NO_FORMAL_DAILY_PRIORITY_LIST_RECONFIRMED_2026_11_22_NIGHT_CLOSURE_ONLY",
+  "daily_priorities_status": "CLOSED_RETROSPECTIVE_NO_FORMAL_RANKING",
   "morning_orientation_2026_10_25": {
     "status": "USER_CORRECTED_PARTIAL_SCHEDULE_AND_MEDICATION_CONFIRMED_TRANSPORT_RISK_UNRESOLVED",
     "user_reported_plan": "User confirms prescribed pill taken. Reports shifts on Sunday Oct 25, Monday Oct 26 and Tuesday Oct 27. User plans breakfast and bicycle commute with extra clothing; weather described as foggy. User reports €70 incoming, correcting earlier amount.",
